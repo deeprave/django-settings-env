@@ -232,14 +232,14 @@ dev = [
 
 [[package]]
 name = "envex"
-version = "5.1.0"
+version = "5.1.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pycryptodome" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/56/10/5c38d4c4dfc606206f0f11031c38049dccc2cf1424689aad54d0b256a5d1/envex-5.1.0.tar.gz", hash = "sha256:3516080f5f40458132e59abb7a468b62590347aca3acc85ba6373d886378c5ef", size = 34042, upload-time = "2026-07-29T20:54:14.1Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/92/8c/d4cee7c56a2fe6cfe1e3c3ee4da38b4e56de5dbfbacba24bffaae44831bf/envex-5.1.3.tar.gz", hash = "sha256:89adcf24cfb15f46627eb37ae45c0c2a5ef34826e05761b45a30e1d603435f39", size = 35364, upload-time = "2026-11-16T05:04:51.698Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9c/a4/e4bbbf3edc4542b9d4c33d1900360b626b63384acbc48130c6e37f21a99a/envex-5.1.0-py3-none-any.whl", hash = "sha256:b01645f907c2a8217502c0b72c0093c117e14063a03f40c0d3f9adbdc8a68cc0", size = 40285, upload-time = "2026-07-29T20:54:13.028Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/17/887f1d022a95004884e803cfdb20bc028ba841f80b5d51986328fa3655f6/envex-5.1.3-py3-none-any.whl", hash = "sha256:f8bceb758eaff30cca588fbd46ec3d9e72fd96db7d04f4af5e6e2cd21ca6867d", size = 40284, upload-time = "2026-11-16T05:04:50.75Z" },
 ]
 
 [[package]]
