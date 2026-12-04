@@ -21,9 +21,7 @@ class TestDeferredSettingRendering:
         [("value", "value"), (0, "0"), (False, "False"), (None, "")],
     )
     def test_renders_environment_and_default_values_as_strings(self, value, expected):
-        setting = deferred_setting(
-            Env(environ={}, readenv=False), "VALUE", default=value
-        )
+        setting = deferred_setting(Env(environ={}, readenv=False), "VALUE", default=value)
 
         assert str(setting) == expected
         assert f"{setting}" == expected

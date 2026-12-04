@@ -1,5 +1,12 @@
 # ChangeLog
 
+### Release 6.2.0
+
+- New `env.mailer_url()` handler (default variable `MAILER_URL`) returning a single
+  Django 6.1+ `MAILERS` alias configuration (`BACKEND` plus lowercase `OPTIONS`).
+  It accepts the same schemes as `email_url`, which is unchanged. Django 5.2 and 6.0
+  remain supported; calling `mailer_url` on them raises `ValueError`.
+
 ### Release 6.1.0
 
 - Flags in `DATABASE_URL` query strings are now correctly promoted onto the database alias.

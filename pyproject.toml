@@ -1,6 +1,6 @@
 [project]
 name = "django-settings-env"
-version = "6.1.0"
+version = "6.2.0"
 description = "12-factor.net settings handler for Django"
 authors = [
     {name = "David Nugent", email = "davidn@uniquode.io"}
@@ -14,6 +14,7 @@ classifiers = [
     "Programming Language :: Python :: 3.14",
     "Framework :: Django :: 5.2",
     "Framework :: Django :: 6.0",
+    "Framework :: Django :: 6.1",
 ]
 dependencies = [
     "django>=5.2,<7.0",
@@ -41,7 +42,7 @@ vault = [
     "hvac>=1.1.1",
 ]
 
-[tool.pytest.ini-options]
+[tool.pytest.ini_options]
 minversion = "8.0"
 addopts = "-ra -q"
 pythonpath = [ "." ]

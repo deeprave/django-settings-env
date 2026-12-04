@@ -141,6 +141,7 @@ Some Django-specific functionality is included in this module, added via plugins
 | DATABASE_URL     | `env.database_url()` |
 | CACHE_URL        | `env.cache_url()`    |
 | EMAIL_URL        | `env.email_url()`    |
+| MAILER_URL       | `env.mailer_url()`   |
 | SEARCH_URL       | `env.search_url()`   |
 | QUEUE_URL        | `env.queue_url()`    |
 | TASKS_URL        | `env.tasks_url()`    |
@@ -262,6 +263,31 @@ Supported schemas:
 | dummymail   | do-nothing email backend      |
 | amazonses   | Amazon Simple Email Service   |
 | amazon-ses  | Amazon Simple Email Service   |
+
+### `mailer_url`
+
+- Provided by the `plugin_mailer` module.
+
+Returns a single alias for Django's `MAILERS` setting, available in Django 6.1
+or later (earlier versions raise `ValueError`). It accepts the same URL form and
+schemes as `email_url`, but returns `BACKEND` and lowercase `OPTIONS` keys as
+expected by `MAILERS`, rather than the deprecated flat `EMAIL_*` settings. Its
+default environment variable is `MAILER_URL`; pass a variable name to use
+another value:
+
+```python
+MAILERS = {
+    "default": env.mailer_url(),
+    "bulk": env.mailer_url("BULK_MAILER_URL"),
+}
+```
+
+Only options valid for the selected backend are generated: SMTP schemes set
+`host`, `port`, `username`, `password` and `use_tls`/`use_ssl`; `filemail` sets
+`file_path`; the other schemes set only options given in the query string.
+Query options such as `timeout`, `ssl_certfile`, `ssl_keyfile` and
+`fail_silently` are passed through to `OPTIONS`, with numeric and boolean
+values converted.
 
 ### `search_url`
 
