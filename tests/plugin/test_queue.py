@@ -36,6 +36,7 @@ def test_queue_plugin_get_backend_options_handling(queue_plugin):
     assert result["TIMEOUT"] == 300
     assert result["KEY_PREFIX"] == "my_prefix"
 
+
 def test_queue_plugin_get_backend_backend_kwarg_override(queue_plugin):
     url = "redis://localhost:6379/0"
     custom_backend = "my.custom.Backend"

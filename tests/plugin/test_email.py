@@ -73,7 +73,15 @@ def test_get_backend_with_update_dict():
 
 @pytest.mark.parametrize(
     "scheme",
-    ["smtp+tls", "consolemail", "filemail", "memorymail", "dummymail", "amazonses", "amazon-ses"],
+    [
+        "smtp+tls",
+        "consolemail",
+        "filemail",
+        "memorymail",
+        "dummymail",
+        "amazonses",
+        "amazon-ses",
+    ],
 )
 def test_email_plugin_supports_each_remaining_declared_scheme(scheme):
     config = EmailPlugin().get_backend(f"{scheme}://localhost")
